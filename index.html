@@ -1,0 +1,1144 @@
+HTML
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>SYM CONSULTANCY | Free Digital Marketing Coaching</title>
+
+<meta name="description" content="Learn social media marketing for free with SYM CONSULTANCY. Help your local business reach more customers through Facebook, Instagram and WhatsApp.">
+
+<meta name="keywords" content="free social media marketing coaching, digital marketing, local business marketing, SYM CONSULTANCY">
+
+<meta name="author" content="SYM CONSULTANCY">
+<meta name="theme-color" content="#101b35">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23101b35'/%3E%3Ctext x='50' y='65' text-anchor='middle' font-size='43' font-weight='bold' fill='%23c7f36b'%3ESYM%3C/text%3E%3C/svg%3E">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+ --dark:#101b35;
+ --dark2:#172747;
+ --green:#c7f36b;
+ --blue:#526fff;
+ --light:#f6f8fc;
+ --text:#192641;
+ --muted:#68748b;
+}
+
+* {box-sizing:border-box}
+
+html {
+ scroll-behavior:smooth;
+ scroll-padding-top:85px;
+}
+
+body {
+ margin:0;
+ font-family:'DM Sans',sans-serif;
+ color:var(--text);
+}
+
+.navbar {
+ background:var(--dark);
+ padding:14px 0;
+}
+
+.brand {
+ font-family:Manrope,sans-serif;
+ font-size:17px;
+ font-weight:800;
+ color:white;
+ text-decoration:none;
+}
+
+.brand span {color:var(--green)}
+
+.brand small {
+ display:block;
+ color:#aab7d0;
+ font-size:8px;
+ letter-spacing:2px;
+}
+
+.logo {
+ background:var(--green);
+ color:var(--dark);
+ width:42px;
+ height:42px;
+ display:grid;
+ place-items:center;
+ border-radius:11px;
+ font-weight:900;
+ font-size:13px;
+}
+
+.nav-link {
+ color:#dce3f1!important;
+ font-size:13px;
+}
+
+.nav-link:hover {color:var(--green)!important}
+
+.nav-btn {
+ background:var(--green);
+ color:var(--dark);
+ padding:10px 18px;
+ border-radius:7px;
+ font-weight:800;
+ text-decoration:none;
+ font-size:13px;
+}
+
+.hero {
+ background:var(--dark);
+ color:white;
+ padding:145px 0 85px;
+ position:relative;
+ overflow:hidden;
+}
+
+.hero:before {
+ content:"";
+ position:absolute;
+ width:400px;
+ height:400px;
+ background:#526fff;
+ opacity:.13;
+ filter:blur(100px);
+ right:-100px;
+ top:20px;
+}
+
+.tag {
+ display:inline-block;
+ color:var(--green);
+ font-size:11px;
+ letter-spacing:2px;
+ font-weight:800;
+ border:1px solid #ffffff30;
+ padding:10px 15px;
+ border-radius:30px;
+}
+
+.hero h1 {
+ font-family:Manrope,sans-serif;
+ font-size:clamp(39px,6vw,68px);
+ font-weight:800;
+ line-height:1.12;
+ letter-spacing:-2px;
+ margin:25px 0;
+}
+
+.hero h1 span {color:var(--green)}
+
+.hero p {
+ color:#c0cbde;
+ font-size:16px;
+ line-height:1.9;
+ max-width:570px;
+}
+
+.btn-main {
+ background:var(--green);
+ color:var(--dark);
+ padding:15px 23px;
+ border-radius:7px;
+ text-decoration:none;
+ font-weight:800;
+ font-size:13px;
+ display:inline-block;
+ border:0;
+}
+
+.btn-main:hover {
+ background:#ddff9b;
+ color:var(--dark);
+}
+
+.btn-outline {
+ border:1px solid #71809e;
+ color:white;
+ padding:14px 22px;
+ border-radius:7px;
+ text-decoration:none;
+ font-size:13px;
+ font-weight:700;
+ display:inline-block;
+}
+
+.btn-outline:hover {
+ background:white;
+ color:var(--dark);
+}
+
+.hero-card {
+ background:linear-gradient(145deg,#20345c,#172440);
+ border:1px solid #ffffff25;
+ border-radius:18px;
+ padding:30px;
+ text-align:center;
+ box-shadow:0 25px 60px #0004;
+}
+
+.hero-icon {
+ font-size:70px;
+ margin:20px 0;
+}
+
+.hero-card h3 {
+ font-family:Manrope;
+ font-size:21px;
+ font-weight:800;
+}
+
+.hero-card p {
+ font-size:12px;
+ margin:auto;
+}
+
+.hero-bottom {
+ margin-top:60px;
+ padding-top:20px;
+ border-top:1px solid #ffffff25;
+ color:#9eabc4;
+ font-size:10px;
+ letter-spacing:2px;
+}
+
+.trust {
+ background:var(--green);
+ padding:18px 0;
+ font-size:12px;
+ font-weight:800;
+}
+
+.section {
+ padding:90px 0;
+}
+
+.section-light {background:var(--light)}
+
+.kicker {
+ color:var(--blue);
+ font-size:10px;
+ letter-spacing:2.5px;
+ font-weight:800;
+ margin-bottom:15px;
+}
+
+.heading {
+ font-family:Manrope,sans-serif;
+ font-size:clamp(32px,4vw,47px);
+ font-weight:800;
+ letter-spacing:-1.5px;
+ line-height:1.2;
+}
+
+.heading span {color:var(--blue)}
+
+.description {
+ color:var(--muted);
+ font-size:14px;
+ line-height:1.9;
+}
+
+.feature {
+ background:white;
+ border:1px solid #e8ebf2;
+ border-radius:12px;
+ padding:27px;
+ height:100%;
+ transition:.2s;
+}
+
+.feature:hover {
+ transform:translateY(-5px);
+ box-shadow:0 15px 35px #15254a12;
+}
+
+.feature-icon {
+ width:50px;
+ height:50px;
+ background:#eef2ff;
+ border-radius:12px;
+ display:grid;
+ place-items:center;
+ font-size:23px;
+}
+
+.feature h3 {
+ font-family:Manrope;
+ font-size:17px;
+ font-weight:800;
+ margin-top:20px;
+}
+
+.feature p {
+ color:var(--muted);
+ font-size:13px;
+ line-height:1.8;
+ margin:0;
+}
+
+.steps {
+ border-left:2px solid #e1e6f1;
+ padding-left:28px;
+}
+
+.step {
+ position:relative;
+ padding-bottom:30px;
+}
+
+.step:last-child {padding-bottom:0}
+
+.step-number {
+ position:absolute;
+ left:-44px;
+ width:30px;
+ height:30px;
+ border-radius:50%;
+ display:grid;
+ place-items:center;
+ background:var(--dark);
+ color:var(--green);
+ font-weight:800;
+}
+
+.step h3 {
+ font-family:Manrope;
+ font-size:16px;
+ font-weight:800;
+}
+
+.step p {
+ color:var(--muted);
+ font-size:13px;
+ line-height:1.8;
+}
+
+.quote {
+ background:var(--dark);
+ color:white;
+ border-radius:15px;
+ padding:60px 30px;
+ text-align:center;
+}
+
+.quote h2 {
+ font-family:Manrope;
+ font-weight:800;
+ font-size:clamp(27px,4vw,40px);
+}
+
+.quote h2 span {color:var(--green)}
+
+.quote p {
+ color:#bdc8dc;
+ max-width:650px;
+ margin:20px auto 0;
+ line-height:1.9;
+ font-size:14px;
+}
+
+.accordion-item {
+ border:1px solid #e5e9f1!important;
+ border-radius:8px!important;
+ margin-bottom:10px;
+ overflow:hidden;
+}
+
+.accordion-button {
+ font-weight:700;
+ font-size:14px;
+ padding:20px;
+}
+
+.accordion-button:not(.collapsed) {
+ background:#edf1ff;
+ color:var(--blue);
+}
+
+.accordion-body {
+ color:var(--muted);
+ font-size:13px;
+ line-height:1.8;
+}
+
+.enquiry {
+ background:var(--light);
+ border:1px solid #e5e9f1;
+ border-radius:15px;
+ padding:30px;
+}
+
+.form-control,.form-select {
+ padding:12px;
+ border-radius:7px;
+ font-size:13px;
+ border:1px solid #dfe4ed;
+}
+
+.form-label {
+ font-size:12px;
+ font-weight:800;
+}
+
+.form-control:focus,.form-select:focus {
+ border-color:var(--blue);
+ box-shadow:0 0 0 3px #526fff20;
+}
+
+.form-check-label {
+ font-size:11px;
+ color:var(--muted);
+ line-height:1.7;
+}
+
+.contact-item {
+ margin-bottom:22px;
+}
+
+.contact-item small {
+ display:block;
+ color:#8792a7;
+ font-size:10px;
+ letter-spacing:2px;
+ font-weight:800;
+}
+
+.contact-item a,.contact-item strong {
+ color:var(--text);
+ font-weight:700;
+ text-decoration:none;
+ font-size:14px;
+}
+
+footer {
+ background:var(--dark);
+ color:white;
+ padding:55px 0 20px;
+}
+
+footer p {
+ color:#aab7d0;
+ font-size:12px;
+ line-height:1.8;
+}
+
+footer a {
+ color:#dce3f1;
+ text-decoration:none;
+ font-size:12px;
+ margin-right:15px;
+}
+
+footer a:hover {color:var(--green)}
+
+.footer-bottom {
+ border-top:1px solid #ffffff25;
+ padding-top:20px;
+ margin-top:30px;
+ color:#94a1ba;
+ font-size:10px;
+}
+
+.whatsapp-float {
+ position:fixed;
+ right:20px;
+ bottom:20px;
+ width:55px;
+ height:55px;
+ border-radius:50%;
+ background:#20c76a;
+ color:white;
+ display:grid;
+ place-items:center;
+ text-decoration:none;
+ font-size:25px;
+ z-index:999;
+ box-shadow:0 5px 20px #0003;
+}
+
+.whatsapp-float:hover {color:white}
+
+@media(max-width:767px) {
+ .hero {padding:120px 0 65px}
+ .hero h1 {letter-spacing:-1px}
+ .section {padding:65px 0}
+ .enquiry {padding:20px}
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+<div class="container">
+
+<a class="brand d-flex align-items-center gap-2" href="#home">
+ <div class="logo">SYM</div>
+ <div>SYM <span>CONSULTANCY</span>
+ <small>LEARN • GROW • REACH</small></div>
+</a>
+
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+<ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+<li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+<li class="nav-item"><a class="nav-link" href="#learning">Coaching</a></li>
+<li class="nav-item"><a class="nav-link" href="#process">Process</a></li>
+<li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+<li class="nav-item"><a class="nav-btn" href="#register">JOIN FREE ↗</a></li>
+</ul>
+</div>
+
+</div>
+</nav>
+
+<!-- HERO -->
+
+<header class="hero" id="home">
+<div class="container position-relative">
+
+<div class="row align-items-center g-5">
+
+<div class="col-lg-7">
+
+<div class="tag">✦ FREE SOCIAL MEDIA MARKETING COACHING</div>
+
+<h1>
+Make Your Local Business
+<span>Visible Online.</span>
+</h1>
+
+<p>
+Your products and services deserve more attention.
+Learn how to use Facebook, Instagram and WhatsApp to connect with potential customers in your local area.
+</p>
+
+<div class="d-flex flex-wrap gap-3 mt-4">
+
+<a href="#register" class="btn-main">
+GET FREE COACHING ↗
+</a>
+
+<a href="#learning" class="btn-outline">
+EXPLORE WHAT YOU'LL LEARN
+</a>
+
+</div>
+
+<div class="hero-bottom">
+SMALL BUSINESS • LOCAL MARKETING • DIGITAL GROWTH
+</div>
+
+</div>
+
+<div class="col-lg-5">
+
+<div class="hero-card">
+
+<div class="tag">YOUR DIGITAL GROWTH JOURNEY</div>
+
+<div class="hero-icon">📱 🚀</div>
+
+<h3>Learn. Promote. Grow.</h3>
+
+<p>
+Practical social media marketing knowledge for local shops, service providers and small businesses.
+</p>
+
+<div class="mt-4">
+<span style="color:#c7f36b;font-weight:800;font-size:12px">
+100% FREE COACHING
+</span>
+</div>
+
+</div>
+
+</div>
+
+</div>
+</div>
+</header>
+
+<div class="trust">
+<div class="container d-flex justify-content-around flex-wrap gap-3">
+<span>✓ LOCAL SHOPS</span>
+<span>✓ HOME BUSINESSES</span>
+<span>✓ SERVICE PROVIDERS</span>
+<span>✓ NEW ENTREPRENEURS</span>
+</div>
+</div>
+
+<!-- ABOUT -->
+
+<section class="section" id="about">
+<div class="container">
+
+<div class="row align-items-center g-5">
+
+<div class="col-lg-5">
+<div class="kicker">ABOUT SYM CONSULTANCY</div>
+
+<h2 class="heading">
+Every Small Business Deserves
+<span>Digital Visibility.</span>
+</h2>
+</div>
+
+<div class="col-lg-7">
+
+<p class="description" style="font-size:16px">
+Many local businesses have excellent products and services but struggle to reach customers online.
+</p>
+
+<p class="description">
+SYM CONSULTANCY aims to make social media marketing knowledge accessible through free, practical and beginner-friendly coaching.
+</p>
+
+<p class="description">
+Our goal is to help local entrepreneurs understand digital platforms, create promotional content and reach people in their own areas.
+</p>
+
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- LEARNING -->
+
+<section class="section section-light" id="learning">
+<div class="container">
+
+<div class="text-center mb-5">
+<div class="kicker">OUR COACHING PROGRAM</div>
+<h2 class="heading">What Will You <span>Learn?</span></h2>
+<p class="description">
+Practical digital marketing skills for your business.
+</p>
+</div>
+
+<div class="row g-4">
+
+<div class="col-md-6 col-lg-4">
+<div class="feature">
+<div class="feature-icon">📱</div>
+<h3>Social Media Basics</h3>
+<p>Understand Facebook pages, Instagram accounts, reach and engagement.</p>
+</div>
+</div>
+
+<div class="col-md-6 col-lg-4">
+<div class="feature">
+<div class="feature-icon">🎯</div>
+<h3>Local Customer Hunting</h3>
+<p>Learn how to identify and reach potential customers in your local area.</p>
+</div>
+</div>
+
+<div class="col-md-6 col-lg-4">
+<div class="feature">
+<div class="feature-icon">📸</div>
+<h3>Content Creation</h3>
+<p>Learn to create promotional posts, product photos, captions and reels.</p>
+</div>
+</div>
+
+<div class="col-md-6 col-lg-4">
+<div class="feature">
+<div class="feature-icon">📍</div>
+<h3>Local Business Promotion</h3>
+<p>Understand how to improve your business visibility among nearby customers.</p>
+</div>
+</div>
+
+<div class="col-md-6 col-lg-4">
+<div class="feature">
+<div class="feature-icon">💬</div>
+<h3>WhatsApp Marketing</h3>
+<p>Learn to use WhatsApp Business for enquiries and customer communication.</p>
+</div>
+</div>
+
+<div class="col-md-6 col-lg-4">
+<div class="feature">
+<div class="feature-icon">📊</div>
+<h3>Marketing Analysis</h3>
+<p>Understand basic social media insights and improve your marketing strategy.</p>
+</div>
+</div>
+
+</div>
+
+<p class="text-center description mt-4" style="font-size:11px">
+Coaching focuses on organic marketing basics. Paid advertising budgets and guaranteed sales are not included.
+</p>
+
+</div>
+</section>
+
+<!-- BENEFITS -->
+
+<section class="section">
+<div class="container">
+
+<div class="row align-items-center g-5">
+
+<div class="col-lg-5">
+<div class="kicker">WHY LEARN WITH US?</div>
+
+<h2 class="heading">
+Marketing Knowledge Should Not Be
+<span>Expensive.</span>
+</h2>
+
+<p class="description mt-3">
+Small business owners should have the opportunity to understand digital marketing without worrying about coaching fees.
+</p>
+</div>
+
+<div class="col-lg-7">
+
+<div class="row g-3">
+
+<div class="col-6">
+<div class="feature">
+<h3>₹0</h3>
+<p>Coaching fee</p>
+</div>
+</div>
+
+<div class="col-6">
+<div class="feature">
+<h3>Beginner</h3>
+<p>Friendly learning</p>
+</div>
+</div>
+
+<div class="col-6">
+<div class="feature">
+<h3>Practical</h3>
+<p>Business-focused lessons</p>
+</div>
+</div>
+
+<div class="col-6">
+<div class="feature">
+<h3>Local</h3>
+<p>Customer-focused approach</p>
+</div>
+</div>
+
+</div>
+
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- PROCESS -->
+
+<section class="section section-light" id="process">
+<div class="container">
+
+<div class="row g-5">
+
+<div class="col-lg-5">
+<div class="kicker">HOW IT WORKS</div>
+
+<h2 class="heading">
+Your Journey Starts
+<span>Here.</span>
+</h2>
+
+<p class="description mt-3">
+Register your interest and take the first step towards learning social media marketing.
+</p>
+</div>
+
+<div class="col-lg-7">
+
+<div class="steps">
+
+<div class="step">
+<div class="step-number">1</div>
+<h3>Fill Out Registration Form</h3>
+<p>Share your name, business details and learning requirements.</p>
+</div>
+
+<div class="step">
+<div class="step-number">2</div>
+<h3>Connect With Us</h3>
+<p>Your enquiry will open in WhatsApp for you to review and send.</p>
+</div>
+
+<div class="step">
+<div class="step-number">3</div>
+<h3>Discuss Your Learning Goals</h3>
+<p>We will discuss your interests and the coaching process.</p>
+</div>
+
+<div class="step">
+<div class="step-number">4</div>
+<h3>Start Learning</h3>
+<p>Learn practical concepts and apply them to your business.</p>
+</div>
+
+</div>
+
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- MISSION -->
+
+<section class="section">
+<div class="container">
+<div class="quote">
+
+<div class="kicker" style="color:#c7f36b">OUR MISSION</div>
+
+<h2>
+Helping Small Businesses Become
+<span>Digitally Stronger.</span>
+</h2>
+
+<p>
+A neighbourhood shop, a home-based business or a local service provider — every business has the potential to build its online presence. We want to help business owners take that first step.
+</p>
+
+<p style="color:#c7f36b;font-weight:800">
+— SYM CONSULTANCY
+</p>
+
+</div>
+</div>
+</section>
+
+<!-- FAQ -->
+
+<section class="section section-light" id="faq">
+<div class="container">
+
+<div class="text-center mb-5">
+<div class="kicker">FREQUENTLY ASKED QUESTIONS</div>
+<h2 class="heading">Have Any <span>Questions?</span></h2>
+</div>
+
+<div class="accordion mx-auto" style="max-width:800px" id="faqList">
+
+<div class="accordion-item">
+<h3 class="accordion-header">
+<button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#faq1">
+Is the coaching really free?
+</button>
+</h3>
+<div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqList">
+<div class="accordion-body">
+Yes. The coaching described here is offered without coaching fees. Any separate internet, tools or advertising expenses are your responsibility.
+</div>
+</div>
+</div>
+
+<div class="accordion-item">
+<h3 class="accordion-header">
+<button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq2">
+Who can register?
+</button>
+</h3>
+<div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqList">
+<div class="accordion-body">
+Local shop owners, small business owners, service providers, home businesses and beginners interested in social media marketing can register.
+</div>
+</div>
+</div>
+
+<div class="accordion-item">
+<h3 class="accordion-header">
+<button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq3">
+Do I need previous experience?
+</button>
+</h3>
+<div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqList">
+<div class="accordion-body">
+No. The coaching is designed for beginners. A smartphone and internet connection will be useful.
+</div>
+</div>
+</div>
+
+<div class="accordion-item">
+<h3 class="accordion-header">
+<button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq4">
+Will I get guaranteed customers?
+</button>
+</h3>
+<div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqList">
+<div class="accordion-body">
+No. We provide learning and guidance, not guaranteed sales, customers or leads. Results depend on your business and implementation.
+</div>
+</div>
+</div>
+
+<div class="accordion-item">
+<h3 class="accordion-header">
+<button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq5">
+How can I join?
+</button>
+</h3>
+<div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqList">
+<div class="accordion-body">
+Complete the registration form below. WhatsApp will open with your enquiry. Press Send to submit it.
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- REGISTRATION -->
+
+<section class="section" id="register">
+<div class="container">
+
+<div class="row g-5">
+
+<div class="col-lg-5">
+
+<div class="kicker">FREE REGISTRATION</div>
+
+<h2 class="heading">
+Let's Start Your
+<span>Digital Journey.</span>
+</h2>
+
+<p class="description mt-3">
+Interested in learning social media marketing? Fill in the form and connect with SYM CONSULTANCY.
+</p>
+
+<div class="mt-5">
+
+<div class="contact-item">
+<small>WHATSAPP</small>
+<a href="https://wa.me/919382085005">+91 93820 85005</a>
+</div>
+
+<div class="contact-item">
+<small>EMAIL</small>
+<a href="mailto:digititanic@gmail.com">digititanic@gmail.com</a>
+</div>
+
+<div class="contact-item">
+<small>ADDRESS</small>
+<strong>743383, West Bengal, India</strong>
+</div>
+
+</div>
+
+</div>
+
+<div class="col-lg-7">
+
+<form class="enquiry" id="registrationForm">
+
+<h3 class="fw-bold mb-4">Registration Form</h3>
+
+<div class="row g-3">
+
+<div class="col-md-6">
+<label class="form-label">Full Name *</label>
+<input class="form-control" name="name" required maxlength="80" placeholder="Your full name">
+</div>
+
+<div class="col-md-6">
+<label class="form-label">Mobile Number *</label>
+<input class="form-control" name="phone" type="tel" required pattern="[6-9][0-9]{9}" maxlength="10" placeholder="10 digit mobile number">
+</div>
+
+<div class="col-md-6">
+<label class="form-label">Business Name</label>
+<input class="form-control" name="business" maxlength="100" placeholder="Your business name">
+</div>
+
+<div class="col-md-6">
+<label class="form-label">Your Location *</label>
+<input class="form-control" name="location" required maxlength="100" placeholder="Town / Village">
+</div>
+
+<div class="col-md-6">
+<label class="form-label">Business Category *</label>
+<select class="form-select" name="category" required>
+<option value="">Select category</option>
+<option>Retail Shop</option>
+<option>Restaurant / Food</option>
+<option>Clothing / Fashion</option>
+<option>Beauty / Salon</option>
+<option>Repair Service</option>
+<option>Professional Service</option>
+<option>Home Business</option>
+<option>Manufacturing / Wholesale</option>
+<option>Starting a Business</option>
+<option>Other</option>
+</select>
+</div>
+
+<div class="col-md-6">
+<label class="form-label">What do you want to learn?</label>
+<select class="form-select" name="interest">
+<option>Facebook Marketing</option>
+<option>Instagram Marketing</option>
+<option>WhatsApp Business</option>
+<option>Local Customer Hunting</option>
+<option>Content Creation</option>
+<option>Complete Beginner Course</option>
+</select>
+</div>
+
+<div class="col-12">
+<label class="form-label">Your Goal</label>
+<textarea class="form-control" name="goal" rows="3" maxlength="500" placeholder="Tell us what you want to achieve..."></textarea>
+</div>
+
+<div class="col-12">
+<div class="form-check">
+<input class="form-check-input" type="checkbox" required id="consent">
+<label class="form-check-label" for="consent">
+I agree to share my details with SYM CONSULTANCY for this coaching enquiry.
+</label>
+</div>
+</div>
+
+<div class="col-12">
+<button class="btn-main w-100" type="submit">
+SUBMIT THROUGH WHATSAPP ↗
+</button>
+<p class="text-center mt-3" style="font-size:10px;color:#8792a7">
+Your WhatsApp message will be prepared automatically. You must press Send in WhatsApp.
+</p>
+<div id="formMessage" class="text-center small fw-bold mt-2"></div>
+</div>
+
+</div>
+</form>
+
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+<div class="container">
+
+<div class="row g-4">
+
+<div class="col-lg-5">
+<a href="#home" class="brand">
+<div class="logo mb-2">SYM</div>
+SYM <span>CONSULTANCY</span>
+</a>
+<p class="mt-3">
+Free Social Media Marketing Coaching for local businesses and aspiring entrepreneurs.
+</p>
+</div>
+
+<div class="col-lg-3">
+<h6 class="fw-bold mb-3">QUICK LINKS</h6>
+<a href="#about">About</a><br><br>
+<a href="#learning">Coaching</a><br><br>
+<a href="#faq">FAQ</a><br><br>
+<a href="#register">Registration</a>
+</div>
+
+<div class="col-lg-4">
+<h6 class="fw-bold mb-3">CONTACT US</h6>
+<p>WhatsApp: +91 93820 85005</p>
+<p>Email: digititanic@gmail.com</p>
+<p>743383, West Bengal, India</p>
+</div>
+
+</div>
+
+<div class="footer-bottom d-flex justify-content-between flex-wrap gap-2">
+<span>© <span id="year"></span> SYM CONSULTANCY. All Rights Reserved.</span>
+<span>LEARN • GROW • REACH</span>
+</div>
+
+</div>
+</footer>
+
+<a href="https://wa.me/919382085005?text=Hello%20SYM%20CONSULTANCY%2C%20I%20want%20to%20know%20about%20free%20coaching." class="whatsapp-float" target="_blank" rel="noopener" aria-label="Contact on WhatsApp">☏</a>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+document.getElementById("year").textContent = new Date().getFullYear();
+
+document.getElementById("registrationForm").addEventListener("submit", function(e) {
+
+ e.preventDefault();
+
+ if (!this.reportValidity()) return;
+
+ const form = new FormData(this);
+
+ const message =
+`NEW FREE COACHING REGISTRATION
+------------------------------
+
+Name: ${form.get("name")}
+Mobile: ${form.get("phone")}
+Business: ${form.get("business") || "Not provided"}
+Location: ${form.get("location")}
+Category: ${form.get("category")}
+Learning Interest: ${form.get("interest")}
+Goal: ${form.get("goal") || "Not provided"}
+
+I am interested in free Social Media Marketing Coaching.
+
+Please contact me with further details.
+
+- SYM CONSULTANCY WEBSITE`;
+
+ const url = "https://wa.me/919382085005?text=" + encodeURIComponent(message);
+
+ document.getElementById("formMessage").textContent =
+ "Opening WhatsApp. Please review your details and press Send.";
+
+ window.open(url, "_blank");
+
+});
+
+// Mobile menu close after navigation
+document.querySelectorAll("#menu .nav-link, #menu .nav-btn").forEach(function(link) {
+ link.addEventListener("click", function() {
+  const menu = document.getElementById("menu");
+  if (menu.classList.contains("show")) {
+   bootstrap.Collapse.getOrCreateInstance(menu).hide();
+  }
+ });
+});
+</script>
+
+</body>
+</html>
